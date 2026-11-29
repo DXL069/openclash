@@ -1,80 +1,79 @@
-payload:
-  # 1. Bitget Web3 钱包与官方核心主域名
-  - DOMAIN-SUFFIX,bitget.com
-  - DOMAIN-SUFFIX,bitget.site
-  - DOMAIN-SUFFIX,bitget.org
-  - DOMAIN-SUFFIX,bitget.net
-  - DOMAIN-SUFFIX,bitget.io
-  - DOMAIN-SUFFIX,bitget.info
-  - DOMAIN-SUFFIX,bitget.vip
-  - DOMAIN-SUFFIX,bitget.cc
-  - DOMAIN-SUFFIX,bitget.co
-  - DOMAIN-SUFFIX,bitget.me
-  - DOMAIN-SUFFIX,bitget.pro
-  - DOMAIN-SUFFIX,bitget.xyz
-  - DOMAIN-SUFFIX,bitget.top
-  - DOMAIN-SUFFIX,bitget.asia
-  - DOMAIN-SUFFIX,bitget.cloud
-  - DOMAIN-SUFFIX,bitget.online
-  - DOMAIN-SUFFIX,bitget.tech
-  - DOMAIN-SUFFIX,bitget.world
+# 1. Bitget Web3 钱包与官方核心主域名
+DOMAIN-SUFFIX,bitget.com
+DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,bitget.org
+DOMAIN-SUFFIX,bitget.net
+DOMAIN-SUFFIX,bitget.io
+DOMAIN-SUFFIX,bitget.info
+DOMAIN-SUFFIX,bitget.vip
+DOMAIN-SUFFIX,bitget.cc
+DOMAIN-SUFFIX,bitget.co
+DOMAIN-SUFFIX,bitget.me
+DOMAIN-SUFFIX,bitget.pro
+DOMAIN-SUFFIX,bitget.xyz
+DOMAIN-SUFFIX,bitget.top
+DOMAIN-SUFFIX,bitget.asia
+DOMAIN-SUFFIX,bitget.cloud
+DOMAIN-SUFFIX,bitget.online
+DOMAIN-SUFFIX,bitget.tech
+DOMAIN-SUFFIX,bitget.world
 
-  # 2. Bitget 钱包专用 API、App 与区域变体域名
-  - DOMAIN-SUFFIX,bitgetapi.com
-  - DOMAIN-SUFFIX,bitgetapp.com
-  - DOMAIN-SUFFIX,bitgetapps.com
-  - DOMAIN-SUFFIX,bitgetwallet.com
-  - DOMAIN-SUFFIX,bitgetwallet.io
-  - DOMAIN-SUFFIX,bitgetwallet.org
-  - DOMAIN-SUFFIX,krbitget.com
-  - DOMAIN-SUFFIX,jpbitget.com
-  - DOMAIN-SUFFIX,trbitget.com
+# 2. Bitget 钱包专用 API、App 与区域变体域名
+DOMAIN-SUFFIX,bitgetapi.com
+DOMAIN-SUFFIX,bitgetapp.com
+DOMAIN-SUFFIX,bitgetapps.com
+DOMAIN-SUFFIX,bitgetwallet.com
+DOMAIN-SUFFIX,bitgetwallet.io
+DOMAIN-SUFFIX,bitgetwallet.org
+DOMAIN-SUFFIX,krbitget.com
+DOMAIN-SUFFIX,jpbitget.com
+DOMAIN-SUFFIX,trbitget.com
 
-  # 3. 原 BitKeep 钱包核心接口、行情与 Swap 域名
-  - DOMAIN-SUFFIX,bitkeep.com
-  - DOMAIN-SUFFIX,bitkeep.io
-  - DOMAIN-SUFFIX,bitkeep.net
-  - DOMAIN-SUFFIX,bitkeep.org
-  - DOMAIN-SUFFIX,bitkeep.life
-  - DOMAIN-SUFFIX,bitkeep.space
-  - DOMAIN-SUFFIX,bitkeep.asia
-  - DOMAIN-SUFFIX,bitkeep.vip
-  - DOMAIN-SUFFIX,bitkeep.top
-  - DOMAIN-SUFFIX,bitkeep.xyz
-  - DOMAIN-SUFFIX,bitkeep.cloud
-  - DOMAIN-SUFFIX,bitkeep.buzz
-  - DOMAIN-SUFFIX,bitkeep.plus
-  - DOMAIN-SUFFIX,bitkeep.biz
-  - DOMAIN-SUFFIX,bitkeep.cc
-  - DOMAIN-SUFFIX,bitkeep.co
-  - DOMAIN-SUFFIX,bitkeep.me
-  - DOMAIN-SUFFIX,bitkeep.pro
-  - DOMAIN-SUFFIX,bitkeep.info
-  - DOMAIN-SUFFIX,bitkeep.club
-  - DOMAIN-SUFFIX,bitkeep.online
-  - DOMAIN-SUFFIX,bitkeep.store
-  - DOMAIN-SUFFIX,bitkeep.tech
-  - DOMAIN-SUFFIX,bitkeep.work
-  - DOMAIN-SUFFIX,bitkeep.world
-  - DOMAIN-SUFFIX,bitkeepapi.com
-  - DOMAIN-SUFFIX,bitkeepcdn.com
-  - DOMAIN-SUFFIX,bkeep.io
-  - DOMAIN-SUFFIX,bkeep.com
+# 3. 原 BitKeep 钱包核心接口、行情与 Swap 域名
+DOMAIN-SUFFIX,bitkeep.com
+DOMAIN-SUFFIX,bitkeep.io
+DOMAIN-SUFFIX,bitkeep.net
+DOMAIN-SUFFIX,bitkeep.org
+DOMAIN-SUFFIX,bitkeep.life
+DOMAIN-SUFFIX,bitkeep.space
+DOMAIN-SUFFIX,bitkeep.asia
+DOMAIN-SUFFIX,bitkeep.vip
+DOMAIN-SUFFIX,bitkeep.top
+DOMAIN-SUFFIX,bitkeep.xyz
+DOMAIN-SUFFIX,bitkeep.cloud
+DOMAIN-SUFFIX,bitkeep.buzz
+DOMAIN-SUFFIX,bitkeep.plus
+DOMAIN-SUFFIX,bitkeep.biz
+DOMAIN-SUFFIX,bitkeep.cc
+DOMAIN-SUFFIX,bitkeep.co
+DOMAIN-SUFFIX,bitkeep.me
+DOMAIN-SUFFIX,bitkeep.pro
+DOMAIN-SUFFIX,bitkeep.info
+DOMAIN-SUFFIX,bitkeep.club
+DOMAIN-SUFFIX,bitkeep.online
+DOMAIN-SUFFIX,bitkeep.store
+DOMAIN-SUFFIX,bitkeep.tech
+DOMAIN-SUFFIX,bitkeep.work
+DOMAIN-SUFFIX,bitkeep.world
+DOMAIN-SUFFIX,bitkeepapi.com
+DOMAIN-SUFFIX,bitkeepcdn.com
+DOMAIN-SUFFIX,bkeep.io
+DOMAIN-SUFFIX,bkeep.com
 
-  # 4. 官方静态资源、CDN、图片与图标库
-  - DOMAIN-SUFFIX,bgstatic.com
-  - DOMAIN-SUFFIX,bitgetstatic.com
-  - DOMAIN-SUFFIX,bg-cdn.com
-  - DOMAIN-SUFFIX,bitkeep-cdn.com
+# 4. 官方静态资源、CDN、图片与图标库
+DOMAIN-SUFFIX,bgstatic.com
+DOMAIN-SUFFIX,bitgetstatic.com
+DOMAIN-SUFFIX,bg-cdn.com
+DOMAIN-SUFFIX,bitkeep-cdn.com
 
-  # 5. 抓包确认的防封锁备用域名、镜像站与日志上报接口
-  - DOMAIN-SUFFIX,noxiaohao.com
-  - DOMAIN-SUFFIX,abcdstable.com
-  - DOMAIN-SUFFIX,gurenla.com
-  - DOMAIN-SUFFIX,bg-api.com
-  - DOMAIN-SUFFIX,bg-app.com
-  - DOMAIN-SUFFIX,bg-web.com
+# 5. 抓包确认的防封锁备用域名、镜像站与日志上报接口
+DOMAIN-SUFFIX,noxiaohao.com
+DOMAIN-SUFFIX,abcdstable.com
+DOMAIN-SUFFIX,gurenla.com
+DOMAIN-SUFFIX,bg-api.com
+DOMAIN-SUFFIX,bg-app.com
+DOMAIN-SUFFIX,bg-web.com
 
-  # 6. 兜底关键字
-  - DOMAIN-KEYWORD,bitget
-  - DOMAIN-KEYWORD,bitkeep
+# 6. 兜底关键字
+DOMAIN-KEYWORD,bitget
+DOMAIN-KEYWORD,bitkeep
