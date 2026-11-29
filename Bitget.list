@@ -77,3 +77,8 @@ DOMAIN-SUFFIX,bg-web.com
 # 6. 兜底关键字
 DOMAIN-KEYWORD,bitget
 DOMAIN-KEYWORD,bitkeep
+
+# 7. OKX
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okx.com
