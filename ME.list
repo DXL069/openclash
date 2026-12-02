@@ -1,23 +1,23 @@
 # > 机场订阅直连
-DOMAIN-SUFFIX,qinyues4.cc
-DOMAIN-SUFFIX,api-huacloud.net
-DOMAIN-SUFFIX,flowercloud.com
-DOMAIN-SUFFIX,xmancdn.net
-DOMAIN-SUFFIX,qtt-163cdn.com
-DOMAIN-SUFFIX,ytoo.xyz
+#DOMAIN-SUFFIX,qinyues4.cc
+#DOMAIN-SUFFIX,api-huacloud.net
+#DOMAIN-SUFFIX,flowercloud.com
+#DOMAIN-SUFFIX,xmancdn.net
+#DOMAIN-SUFFIX,qtt-163cdn.com
+#DOMAIN-SUFFIX,ytoo.xyz
 #DOMAIN-KEYWORD,ssrdog
-DOMAIN-KEYWORD,y-too
-DOMAIN-KEYWORD,flowercloud
-DOMAIN-KEYWORD,fa7x-wl6r
-DOMAIN-KEYWORD,bygcloud
+#DOMAIN-KEYWORD,y-too
+#DOMAIN-KEYWORD,flowercloud
+#DOMAIN-KEYWORD,fa7x-wl6r
+#DOMAIN-KEYWORD,bygcloud
 # > 自维护直连
 #DOMAIN-SUFFIX,433ss.com
 #DOMAIN-SUFFIX,niubixxx.com
 #DOMAIN-SUFFIX,bbffsl.com
 #DOMAIN-SUFFIX,212tt.com  
-DOMAIN-SUFFIX,micun.com
-DOMAIN-SUFFIX,sce-icm.com
-DOMAIN-SUFFIX,api-gateway.umami.dev
-DOMAIN-SUFFIX,ammp-arc.atxapi.com
-DOMAIN-SUFFIX,antacdn.com
-DOMAIN-SUFFIX,7scywdsur7iu2qu8ri.sbs
+#DOMAIN-SUFFIX,micun.com
+#DOMAIN-SUFFIX,sce-icm.com
+#DOMAIN-SUFFIX,api-gateway.umami.dev
+#DOMAIN-SUFFIX,ammp-arc.atxapi.com
+#DOMAIN-SUFFIX,antacdn.com
+#DOMAIN-SUFFIX,7scywdsur7iu2qu8ri.sbs
